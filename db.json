@@ -1,0 +1,209 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 14 Pro",
+      "price": 999.99,
+      "description": "Último modelo de iPhone con tecnología avanzada",
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=300&h=300&fit=crop",
+      "category": "Smartphones",
+      "stock": 25
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S23",
+      "price": 899.99,
+      "description": "Smartphone Android de última generación",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=300&h=300&fit=crop",
+      "category": "Smartphones",
+      "stock": 18
+    },
+    {
+      "id": "3",
+      "name": "MacBook Air M2",
+      "price": 1299.99,
+      "description": "Laptop ultraligera con chip M2 de Apple",
+      "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=300&fit=crop",
+      "category": "Laptops",
+      "stock": 12
+    },
+    {
+      "id": "4",
+      "name": "Sony WH-1000XM4",
+      "price": 299.99,
+      "description": "Audífonos con cancelación de ruido premium",
+      "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=300&h=300&fit=crop",
+      "category": "Audio",
+      "stock": 35
+    },
+    {
+      "id": "5",
+      "name": "Apple Watch Series 8",
+      "price": 399.99,
+      "description": "Reloj inteligente con monitoreo de salud",
+      "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=300&h=300&fit=crop",
+      "category": "Wearables",
+      "stock": 22
+    },
+    {
+      "id": "6",
+      "name": "iPad Pro 12.9",
+      "price": 1099.99,
+      "description": "Tablet profesional con pantalla Liquid Retina",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300&h=300&fit=crop",
+      "category": "Tablets",
+      "stock": 15
+    }
+  ],
+  "sales": [
+    {
+      "id": "1760025056518",
+      "items": [
+        {
+          "id": "1",
+          "name": "iPhone 14 Pro",
+          "price": 999.99,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Samsung Galaxy S23",
+          "price": 899.99,
+          "quantity": 3
+        }
+      ],
+      "total": 3699.96,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T15:50:56.518Z"
+    },
+    {
+      "id": "1760025307772",
+      "items": [
+        {
+          "id": "1",
+          "name": "iPhone 14 Pro",
+          "price": 999.99,
+          "quantity": 6
+        }
+      ],
+      "total": 5999.9400000000005,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T15:55:07.772Z"
+    },
+    {
+      "id": "1760025319155",
+      "items": [
+        {
+          "id": "3",
+          "name": "MacBook Air M2",
+          "price": 1299.99,
+          "quantity": 6
+        }
+      ],
+      "total": 7799.9400000000005,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T15:55:19.155Z"
+    },
+    {
+      "id": 1760030660803,
+      "items": [
+        {
+          "id": "1",
+          "name": "iPhone 14 Pro",
+          "price": 999.99,
+          "quantity": 2
+        },
+        {
+          "id": "6",
+          "name": "iPad Pro 12.9",
+          "price": 1099.99,
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "name": "Apple Watch Series 8",
+          "price": 399.99,
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "Sony WH-1000XM4",
+          "price": 299.99,
+          "quantity": 1
+        }
+      ],
+      "total": 3799.95,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T17:24:20.803Z"
+    },
+    {
+      "id": 1760035370238,
+      "items": [
+        {
+          "id": "3",
+          "name": "MacBook Air M2",
+          "price": 1299.99,
+          "quantity": 2
+        }
+      ],
+      "total": 2599.98,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T18:42:50.238Z"
+    },
+    {
+      "id": 1760035683865,
+      "items": [
+        {
+          "id": "3",
+          "name": "MacBook Air M2",
+          "price": 1299.99,
+          "quantity": 1
+        }
+      ],
+      "total": 1299.99,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T18:48:03.865Z"
+    },
+    {
+      "id": 1760041502252,
+      "items": [
+        {
+          "id": "1",
+          "name": "iPhone 14 Pro",
+          "price": 999.99,
+          "quantity": 2
+        },
+        {
+          "id": "2",
+          "name": "Samsung Galaxy S23",
+          "price": 899.99,
+          "quantity": 1
+        }
+      ],
+      "total": 2899.9700000000003,
+      "customerInfo": {
+        "name": "Cliente",
+        "email": "cliente@email.com"
+      },
+      "date": "2025-10-09T20:25:02.252Z"
+    }
+  ]
+}
